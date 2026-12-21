@@ -1,5 +1,7 @@
 # Sovereign Runtime — Public Evidence Package v0.1
 
+> **Superseded — retained as earlier evidence.** This is the v0.1 public evidence package (581/581). The current package is [sovereign-runtime-public-evidence-package-v0.2](https://github.com/HolyTrinity777/sovereign-runtime-public-evidence-package-v0.2) (chaos 903/903, live API 210/210). Read v0.2 for current numbers; this repo is kept unchanged as the earlier record.
+
 ![Version](https://img.shields.io/badge/version-v0.1-blue)
 ![Status](https://img.shields.io/badge/status-public_evidence_package-success)
 ![Pass Rate](https://img.shields.io/badge/pass_rate-581%2F581%20(100%25)-brightgreen)
